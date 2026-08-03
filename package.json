@@ -1,0 +1,19 @@
+{
+  "name": "scrummy-business",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "astro": "^5.1.0",
+    "canvas-confetti": "^1.9.4"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  }
+}
